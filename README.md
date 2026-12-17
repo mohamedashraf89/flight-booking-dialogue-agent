@@ -4,7 +4,7 @@ A small frame-based dialogue agent for travel requests (flights, hotels, restaur
 
 No LLM and no external API: the agent understands the conversation with regular expressions, a fuzzy city matcher, and a hand-written inventory of flights, hotels and restaurants.
 
-**Live demo:** coming soon.
+**Live demo:** https://flight-booking-dialogue-agent.streamlit.app
 
 ## What it does
 
